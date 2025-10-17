@@ -1,4 +1,4 @@
-# 🚗 Rocket League Cars App
+# Rocket League Cars App
 
 A simple yet powerful web application for managing Rocket League cars. Easily add, edit, and update car attributes such as name, wheels, and other customization options. Designed for Rocket League enthusiasts who want to keep track of their collection or prototypes.
 

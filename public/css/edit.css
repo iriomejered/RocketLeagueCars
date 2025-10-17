@@ -1,0 +1,104 @@
+body {
+    background: #0f0f1a;
+    margin: 0;
+    padding: 20;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+    max-width: 480px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: #1e1e2f;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0e0ff;
+}
+
+h1 {
+    text-align: center;
+    color: #4ecca3;
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-size: 2.2rem;
+    text-shadow: 0 0 8px #4ecca3aa;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #80ffdb;
+    letter-spacing: 0.02em;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #262639;
+    color: #cde4ff;
+    box-shadow: inset 2px 2px 6px #191922, inset -2px -2px 6px #2d2d4f;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]::placeholder {
+    color: #8a8abd;
+    font-style: italic;
+}
+
+input[type="text"]:focus {
+    background-color: #314165;
+    outline: none;
+    box-shadow: 0 0 8px #4ecca3;
+    color: #e0e0ff;
+}
+
+button.btn {
+    width: 100%;
+    background: linear-gradient(45deg, #4ecca3, #3aafa9);
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #3aafa9aa;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+    user-select: none;
+}
+
+button.btn:hover {
+    background: linear-gradient(45deg, #3aafa9, #4ecca3);
+    box-shadow: 0 8px 20px #4ecca3cc;
+}
+
+button.btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 3px 10px #3aafa988;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #80ffdb;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 0.03em;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #4ecca3;
+    text-decoration: underline;
+}
